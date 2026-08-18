@@ -1,6 +1,8 @@
 from app import create_app
 from app.config import config
 
+import utils.transport
+import utils.session
 app = create_app(config)
 
 if __name__ == "__main__":
